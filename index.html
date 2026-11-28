@@ -346,10 +346,10 @@ const P=[
   k:[['96.46%','accuracy, WELFake']],
   b:['Full NLP pipeline comparing Bag of Words, TF-IDF and sentence embeddings across four classifiers.','Bag of Words with an MLP performed best; deployed as a web app.'],
   l:[['Live demo','https://fake-news-detection-system-a3kk6tyq3rafsuhj7zxman.streamlit.app/'],['GitHub',G+'Fake-News-Detection-System']]},
- {big:1,t:'VestGuard: smart vest for intelligent fall detection',s:'Capstone project, Government Hydro Engineering College, Bandla · Team of five led by Arpit Awasthi · ESP32-S3 · MPU6050 · ADXL345 · 2026',
+ {big:1,t:'VestGuard: smart vest for intelligent fall detection',s:'Capstone project, Government Hydro Engineering College, Bandla · Team project led by Arpit Awasthi · ESP32-S3 · MPU6050 · ADXL345 · 2026',
   k:[['86.6%','hard-fall detection'],['76.0%','soft-fall and faint detection'],['135','test trials'],['80','non-fall activities tested']],
   b:['A wearable vest that detects both sudden falls and slow collapses or faints, and alerts the caregiver through a buzzer and a phone notification.','My contribution: helped design the electronic circuit (ESP32-S3, motion sensors, buzzer, battery power) and, working with a tailor, the physical structure of the vest so the sensors stay stable during normal movement.'],
-  l:[['GitHub',G+'VestGuard-Capstone-Project']]}
+  l:[]}
 ];
 document.getElementById('projs').innerHTML=P.map(p=>`<article class="proj${p.big?' big':''}">
 <h3>${p.t}</h3><div class="stack">${p.s}</div>
