@@ -156,6 +156,7 @@ footer .small{margin-top:36px;font-size:14px;opacity:.7}
       <a class="btn" href="https://github.com/ashutoshsharma-08" target="_blank" rel="noopener">GitHub</a>
       <a class="btn" href="https://www.linkedin.com/in/ashutosh-sharma-92458a354" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://ieeexplore.ieee.org/document/11400404" target="_blank" rel="noopener">IEEE paper</a>
+      <a class="btn" href="https://orcid.org/0009-0005-2988-3542" target="_blank" rel="noopener">ORCID</a>
     </div>
     <div class="facts">
       <div><div class="num">8.43</div><span>CGPA, ranked 9th in class</span></div>
@@ -218,7 +219,7 @@ footer .small{margin-top:36px;font-size:14px;opacity:.7}
 </div></section>
 
 <section class="band sec" id="research"><div class="wrap sh">
-  <div><h2 class="h2">Research and publications</h2><p class="kick">Reliable evaluation first: locked test sets, duplicate audits and tested explanations.</p></div>
+  <div><h2 class="h2">Research and publications</h2><p class="kick">Reliable evaluation first: locked test sets, duplicate audits and tested explanations.</p><p class="kick">ORCID iD: <a href="https://orcid.org/0009-0005-2988-3542" target="_blank" rel="noopener">0009-0005-2988-3542</a></p></div>
   <div>
     <article class="pub"><span class="tag com">Under review</span><div>
       <h3>Explainable AI for Diabetic Retinopathy Grading with Uncertainty-Aware Referral and Prioritization</h3>
@@ -316,6 +317,7 @@ footer .small{margin-top:36px;font-size:14px;opacity:.7}
       <li>Phone: <a href="tel:+919015017640">+91 90150 17640</a></li>
       <li><a href="https://github.com/ashutoshsharma-08" target="_blank" rel="noopener">github.com/ashutoshsharma-08</a></li>
       <li><a href="https://www.linkedin.com/in/ashutosh-sharma-92458a354" target="_blank" rel="noopener">LinkedIn profile</a></li>
+      <li>ORCID: <a href="https://orcid.org/0009-0005-2988-3542" target="_blank" rel="noopener">0009-0005-2988-3542</a></li>
       <li>Village Pain Kuffer, P.O. Taproli, Tehsil Rajgarh, Sub-Tehsil Pajhota, District Sirmour, Himachal Pradesh – 173223, India</li>
     </ul>
   </div>
@@ -344,10 +346,10 @@ const P=[
   k:[['96.46%','accuracy, WELFake']],
   b:['Full NLP pipeline comparing Bag of Words, TF-IDF and sentence embeddings across four classifiers.','Bag of Words with an MLP performed best; deployed as a web app.'],
   l:[['Live demo','https://fake-news-detection-system-a3kk6tyq3rafsuhj7zxman.streamlit.app/'],['GitHub',G+'Fake-News-Detection-System']]},
- {big:1,t:'Smart wearable vest for fall detection',s:'ESP32-S3 · IMU sensors · MQTT · Capstone project, team of five · 2026',
-  k:[['86.6%','hard-fall sensitivity'],['76.0%','soft-fall sensitivity'],['88.3%','specificity'],['135','trials']],
-  b:['I designed the electronic circuit (ESP32-S3, IMU module, power supply) and the vest structure that keeps readings stable during normal movement.','The system sends real-time alerts over MQTT; false alarms were reduced to 11.7%.'],
-  l:[]}
+ {big:1,t:'VestGuard: smart vest for intelligent fall detection',s:'Capstone project, Government Hydro Engineering College, Bandla · Team of five led by Arpit Awasthi · ESP32-S3 · MPU6050 · ADXL345 · 2026',
+  k:[['86.6%','hard-fall detection'],['76.0%','soft-fall and faint detection'],['135','test trials'],['80','non-fall activities tested']],
+  b:['A wearable vest that detects both sudden falls and slow collapses or faints, and alerts the caregiver through a buzzer and a phone notification.','My contribution: helped design the electronic circuit (ESP32-S3, motion sensors, buzzer, battery power) and, working with a tailor, the physical structure of the vest so the sensors stay stable during normal movement.'],
+  l:[['GitHub',G+'VestGuard-Capstone-Project']]}
 ];
 document.getElementById('projs').innerHTML=P.map(p=>`<article class="proj${p.big?' big':''}">
 <h3>${p.t}</h3><div class="stack">${p.s}</div>
